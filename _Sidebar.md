@@ -2,6 +2,6 @@
 
 
 [Logbook entries](https://github.com/bierproductie/management/wiki/Logbooks)
- - 36
- - 37
- - 38
+- [U36](https://github.com/bierproductie/management/wiki/U36)
+- [U37](https://github.com/bierproductie/management/wiki/U37)
+- [U38](https://github.com/bierproductie/management/wiki/U38)
