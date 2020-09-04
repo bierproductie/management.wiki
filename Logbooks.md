@@ -8,8 +8,6 @@ Det vil sige at man skal læse fra top til Bund. For at få en forståelse for h
  
 - [Eksempel på logbog](EXAMPLE.md)
 
-<h2>Logbog entries</h2>
+<h2>Logbook entries</h2>
 
-[Uge 36](#36)  
-[Uge 37](#37)  
-[Uge 38](#38) 
+[Uge 36](https://github.com/bierproductie/management/wiki/U36)  
