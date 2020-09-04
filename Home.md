@@ -1,3 +1,3 @@
 Welcome to the management wiki!
 
-TO GO TO README PRES HERE
+Go to [LOGBOOK PRES HERE](Log.md)
