@@ -1,3 +1,3 @@
 Welcome to the management wiki!
 
-Go to [LOGBOOK PRES HERE](Log.md)
+[Overview of logbook entries can be found here](https://github.com/bierproductie/management/wiki/Logbooks)
