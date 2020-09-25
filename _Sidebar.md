@@ -6,3 +6,4 @@
 ### - [W37](https://github.com/bierproductie/management/wiki/W37)
 ### - [W38](https://github.com/bierproductie/management/wiki/W38)
 ### - [W39](https://github.com/bierproductie/management/wiki/W39)
+### - [W40](https://github.com/bierproductie/management/wiki/W40)
