@@ -5,3 +5,4 @@
 - [Week: 38](https://github.com/bierproductie/management/wiki/W38)
 - [Week: 39](https://github.com/bierproductie/management/wiki/W39)
 - [Week: 40](https://github.com/bierproductie/management/wiki/W40)
+- [Week: 41](https://github.com/bierproductie/management/wiki/W41)
